@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Список для чтения</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header id="top">
+      <img src="library.jpg" alt="" fetchpriority="high">
+      <div class="hero-copy">
+        <h1>Список<br>для чтения</h1>
+        <a href="#title">Добавить книгу <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <section id="shelf" aria-labelledby="shelf-title">
+    <div class="section-head"><h2 id="shelf-title">Моя полка</h2><output id="total" aria-label="Количество книг"></output></div>
+    <form>
+      <label for="title">Название книги</label>
+      <div class="entry"><input id="title" autocomplete="off" placeholder="Какую книгу добавим?"><button class="add">Добавить <span aria-hidden="true">＋</span></button></div>
+      <p id="validation" role="alert"></p>
+    </form>
+    <nav aria-label="Фильтр списка"><button data-filter="all">Все</button><button data-filter="pending">К прочтению</button><button data-filter="read">Прочитано</button></nav>
+    <p id="warning" role="alert"></p>
+    <ul></ul>
+    <p id="empty" role="status"></p>
+    </section>
+  </main>
+</body>
+</html>
